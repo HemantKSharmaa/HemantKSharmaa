@@ -1,6 +1,12 @@
 # Hi, this is Hemant 👋
 
-**Software Developer | Java · Spring Boot · MySQL · DSA • Python| LLM Integration · Speech Recognition · Intent Routing · Multithreading | B.Tech IT ’27 | Open for Internships**
+**B.Tech IT undergraduate (2027) w
+ith hands-on experience in Java, Python, and MySQL. Developed S
+IYA — a
+Python-based AI voice assistant integrating LLM (G
+roq API), real-time web search, speech recognition, task
+automation, and a custom PyQt5 GUI. Skilled in DS
+A, OOP, and SDLC.**
 
 [![Follow](https://img.shields.io/github/followers/HemantKSharmaa?label=Follow\&style=social)](https://github.com/HemantKSharmaa)
 ![Profile Views](https://komarev.com/ghpvc/?username=HemantKSharmaa\&color=blueviolet)
